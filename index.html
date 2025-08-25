@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>BASIC CALCULATOR TEST BY SAJi</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="calculator">
+            <h2>Basic Calculator</h2>
+
+      <form oninput="result.value=parseFloat(a.value)+parseFloat(b.value)">
+      <input type="number" id="a" name="a" value="0">
+      <span class="symbol">+</span>
+      <input type="number" id="b" name="b" value="0">
+      <span class="symbol">=</span>
+      <output name="result" for="a b">0</output>
+    </form>
+
+    <form oninput="result.value=parseFloat(c.value)-parseFloat(d.value)">
+      <input type="number" id="c" name="c" value="0">
+      <span class="symbol">-</span>
+      <input type="number" id="d" name="d" value="0">
+      <span class="symbol">=</span>
+      <output name="result" for="c d">0</output>
+    </form>
+
+    <form oninput="result.value=parseFloat(e.value)*parseFloat(f.value)">
+      <input type="number" id="e" name="e" value="0">
+      <span class="symbol">×</span>
+      <input type="number" id="f" name="f" value="0">
+      <span class="symbol">=</span>
+      <output name="result" for="e f">0</output>
+    </form>
+
+    <form oninput="result.value=parseFloat(g.value)/parseFloat(h.value)">
+      <input type="number" id="g" name="g" value="0">
+      <span class="symbol">÷</span>
+      <input type="number" id="h" name="h" value="1">
+      <span class="symbol">=</span>
+      <output name="result" for="g h">0</output>
+    </form>
+        </div>
+    </body>
+
+</html>
